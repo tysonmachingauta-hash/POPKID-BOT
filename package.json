@@ -1,7 +1,7 @@
 {
-  "name": "popkid-md",
+  "name": "alson",
   "version": "1.0.0",
-  "description": "POPKID MD - Multi-device WhatsApp bot with auto-loading plugins",
+  "description": "Cypherx - Multi-device WhatsApp bot with auto-loading plugins",
   "main": "index.js",
   "type": "commonjs",
   "scripts": {
